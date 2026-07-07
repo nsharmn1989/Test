@@ -1,0 +1,38 @@
+# Core AI/ML Libraries
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0  # Optional: only if using OpenAI
+langchain-anthropic>=0.1.15  # For Claude AI support
+langchain-aws>=0.2.0
+langgraph>=0.2.0
+
+# FREE Embeddings (No API Key Needed!)
+langchain-huggingface>=0.0.3
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+torch>=2.3.0  # Required for sentence-transformers
+
+# LLM Providers & Gateway
+openai>=1.30.0  # Optional: only if using OpenAI
+anthropic>=0.34.0  # For Claude AI (you have this!)
+boto3>=1.34.0
+portkey-ai>=1.0.0
+
+# Vector Database
+faiss-cpu>=1.8.0
+# Use faiss-gpu if you have CUDA support
+
+# Document Processing
+pypdf>=4.2.0
+python-docx>=1.1.0
+python-pptx>=0.6.23
+
+# Web Interface
+streamlit>=1.34.0
+streamlit-chat>=0.1.1
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+tiktoken>=0.7.0
+langsmith>=0.1.0
